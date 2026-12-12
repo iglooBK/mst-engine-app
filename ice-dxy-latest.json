@@ -13,12 +13,12 @@
   "lowPrice": 101.445,
   "dataDate": "2026-10-30",
   "reportPublishDate": "2026-11-05",
-  "dataAgeDays": 42,
+  "dataAgeDays": 43,
   "isStale": true,
   "source": "ICE Official U.S. Dollar Historical Prices",
   "sourceReport": "ICE Report 297",
   "sourceFile": "/publicdocs/futures_us_reports/usd_index/US_Dollar_Index_Historical_Prices.xls",
-  "generatedAt": "2026-12-11T23:43:08.619424+00:00",
+  "generatedAt": "2026-12-12T00:36:34.040913+00:00",
   "openInterest": 47767,
   "volume": 16927
 }
